@@ -1,0 +1,379 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9888,
+          10.7747
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "name": "Brgy. Picas Norte",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "barangay": "Picas Norte",
+        "latitude": 10.7747,
+        "longitude": 124.9888,
+        "preferred": false,
+        "capacity_or_notes": "Coastal / Bito River Floodplain (~4.5 m ASL); subject to Bito River overflow and storm surge.",
+        "nearest_evacuation": "Javier Municipal Evacuation Center (Brgy. Santa Cruz, ~4.25 km away)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9952,
+          10.7775
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "name": "Brgy. Batug",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "barangay": "Batug",
+        "latitude": 10.7775,
+        "longitude": 124.9952,
+        "preferred": false,
+        "capacity_or_notes": "Coastal / Bito River Outlet (~6.8 m ASL); lower Bito River floodplain near Leyte Gulf.",
+        "nearest_evacuation": "Javier Municipal Evacuation Center (Brgy. Santa Cruz, ~4.90 km away)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9994,
+          10.7773
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "name": "Brgy. Calzada",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "barangay": "Calzada",
+        "latitude": 10.7773,
+        "longitude": 124.9994,
+        "preferred": false,
+        "capacity_or_notes": "Coastal / Low-Lying Plain (~8.2 m ASL); borders Leyte Gulf and Bito River drainage.",
+        "nearest_evacuation": "Javier Municipal Evacuation Center (Brgy. Santa Cruz, ~5.36 km away)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9212,
+          10.7529
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "name": "Brgy. Odiong",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "barangay": "Odiong",
+        "latitude": 10.7529,
+        "longitude": 124.9212,
+        "preferred": false,
+        "capacity_or_notes": "Riverine Valley (~29.6 m ASL); sits along Sangat and Bito river tributaries.",
+        "nearest_evacuation": "Manlilisid Elementary School / Covered Court (Brgy. Manlilisid, ~2.13 km away); Municipal Evacuation Center: ~4.47 km away"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9565,
+          10.7778
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "name": "Brgy. Rizal",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "barangay": "Rizal",
+        "latitude": 10.7778,
+        "longitude": 124.9565,
+        "preferred": false,
+        "capacity_or_notes": "Lake Bito Basin Margin (~18.3 m ASL); flat agricultural plain west of Lake Bito.",
+        "nearest_evacuation": "Javier Municipal Evacuation Center (Brgy. Santa Cruz, ~746 m away)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9355,
+          10.7904
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "name": "Brgy. Poblacion Zone 2",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "barangay": "Poblacion Zone 2",
+        "latitude": 10.7904,
+        "longitude": 124.9355,
+        "preferred": false,
+        "capacity_or_notes": "Urban Poblacion (~33.2 m ASL); low-lying town center streets prone to storm runoff.",
+        "nearest_evacuation": "Javier Central School (Brgy. Poblacion Zone 1, ~265 m away); Municipal Evacuation Center: ~1.94 km away"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9009,
+          10.7588
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "name": "Brgy. Guindapunan",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "barangay": "Guindapunan",
+        "latitude": 10.7588,
+        "longitude": 124.9009,
+        "preferred": false,
+        "capacity_or_notes": "Highland Divide (~312.8 m ASL); steep mountain slopes in Cadac-an/Bito upper watershed.",
+        "nearest_evacuation": "Manlilisid Elementary School / Covered Court (Brgy. Manlilisid, ~4.39 km away); Municipal Evacuation Center: ~5.95 km away"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9007,
+          10.8173
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "name": "Brgy. Manarug",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "barangay": "Manarug",
+        "latitude": 10.8173,
+        "longitude": 124.9007,
+        "preferred": false,
+        "capacity_or_notes": "Northwestern Upland (~96.4 m ASL); steep mountain terrain near Mount Mahagnao.",
+        "nearest_evacuation": "Brgy. Binulho Evacuation Center (Brgy. Binulho, ~1.72 km away); Municipal Evacuation Center: ~6.77 km away"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9256,
+          10.7202
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "name": "Brgy. Caraye",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "barangay": "Caraye",
+        "latitude": 10.7202,
+        "longitude": 124.9256,
+        "preferred": false,
+        "capacity_or_notes": "Southern Upland (~86.0 m ASL); hilly terrain along Buga River and Abuyog boundary.",
+        "nearest_evacuation": "Manlilisid Elementary School / Covered Court (Brgy. Manlilisid, ~4.03 km away); Municipal Evacuation Center: ~7.29 km away"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9244,
+          10.7973
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "name": "Brgy. Laray",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "barangay": "Laray",
+        "latitude": 10.7973,
+        "longitude": 124.9244,
+        "preferred": false,
+        "capacity_or_notes": "Western Foothill (~51.6 m ASL); sloping upland terrain transitioning toward western ridges.",
+        "nearest_evacuation": "Javier Central School (Brgy. Poblacion Zone 1, ~1.58 km away); Municipal Evacuation Center: ~3.38 km away"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.923,
+          10.7755
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "name": "Brgy. Malitbogay",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "barangay": "Malitbogay",
+        "latitude": 10.7755,
+        "longitude": 124.923,
+        "preferred": false,
+        "capacity_or_notes": "Interior Foothill (~34.6 m ASL); rolling-to-steep slopes along upper river valleys.",
+        "nearest_evacuation": "Javier National High School (Brgy. Poblacion Zone 1, ~2.35 km away); Municipal Evacuation Center: ~3.07 km away"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.914,
+          10.809
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "name": "Brgy. Binulho (Upper Slopes)",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "barangay": "Binulho",
+        "latitude": 10.809,
+        "longitude": 124.914,
+        "preferred": false,
+        "capacity_or_notes": "Western Mountain Range (~67.2 m ASL); highland slopes bordering Baybay mountain divide.",
+        "nearest_evacuation": "Brgy. Binulho Evacuation Center (Brgy. Binulho, ~0 m / on-site); Municipal Evacuation Center: ~5.06 km away"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9505,
+          10.781
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "name": "Javier Municipal Evacuation Center",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "barangay": "Santa Cruz",
+        "latitude": 10.781,
+        "longitude": 124.9505,
+        "preferred": true,
+        "capacity_or_notes": "Capacity: ~400-500 persons (~100 families); DPWH-built standard multi-purpose evacuation center.",
+        "nearest_evacuation": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9395,
+          10.789
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "name": "Javier National High School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "barangay": "Poblacion Zone 1",
+        "latitude": 10.789,
+        "longitude": 124.9395,
+        "preferred": false,
+        "capacity_or_notes": "Capacity: ~600-900 persons (~120-180 families); primary secondary school evacuation campus (School ID: 303379).",
+        "nearest_evacuation": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9376,
+          10.7916
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "name": "Javier Central School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "barangay": "Poblacion Zone 1",
+        "latitude": 10.7916,
+        "longitude": 124.9376,
+        "preferred": false,
+        "capacity_or_notes": "Capacity: ~500-750 persons (~100-150 families); central elementary school shelter (School ID: 121503).",
+        "nearest_evacuation": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.914,
+          10.809
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "name": "Brgy. Binulho Evacuation Center",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "barangay": "Binulho",
+        "latitude": 10.809,
+        "longitude": 124.914,
+        "preferred": false,
+        "capacity_or_notes": "Capacity: ~150-250 persons (~30-50 families); dedicated upland barangay evacuation facility.",
+        "nearest_evacuation": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9407,
+          10.7533
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "name": "Manlilisid Elementary School / Covered Court",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "barangay": "Manlilisid",
+        "latitude": 10.7533,
+        "longitude": 124.9407,
+        "preferred": false,
+        "capacity_or_notes": "Capacity: ~250-400 persons (~50-80 families); designated southern valley cluster shelter.",
+        "nearest_evacuation": ""
+      }
+    }
+  ]
+}
