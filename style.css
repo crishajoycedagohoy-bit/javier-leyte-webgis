@@ -1,0 +1,406 @@
+/* Light Nordic / Floating Glassmorphic HUD Design for Javier, Leyte */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  background-color: #e2e8f0;
+  color: #0f172a;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+#map {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+}
+
+/* Floating Top Header */
+.hud-header {
+  position: fixed;
+  top: 14px;
+  left: 54px;
+  right: 365px;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-left: 5px solid #e11d48;
+  border-radius: 12px;
+  padding: 10px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+}
+
+.hud-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hud-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background-color: #e11d48;
+  box-shadow: 0 0 0 4px rgba(225, 29, 72, 0.2);
+}
+
+.hud-brand h1 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.hud-brand p {
+  font-size: 0.76rem;
+  color: #475569;
+}
+
+.hud-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.crs-tag {
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-family: monospace;
+}
+
+.hud-btn {
+  background: #e11d48;
+  color: #ffffff;
+  border: none;
+  padding: 7px 13px;
+  border-radius: 7px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hud-btn:hover {
+  background: #be123c;
+}
+
+/* Floating Right Glassmorphic Drawer */
+.hud-drawer {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  bottom: 38px;
+  width: 335px;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: 14px;
+  padding: 14px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+}
+
+.drawer-section {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 11px;
+}
+
+.drawer-section h3 {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.command-strip {
+  background: linear-gradient(135deg, #fff1f2 0%, #ffffff 100%);
+  border-left: 4px solid #e11d48;
+}
+
+.strip-label {
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: #e11d48;
+  letter-spacing: 0.05em;
+}
+
+.strip-title, .hub-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-top: 2px;
+}
+
+.strip-coords {
+  font-size: 0.72rem;
+  color: #0284c7;
+  font-family: monospace;
+  margin-top: 3px;
+}
+
+.strip-sub {
+  font-size: 0.7rem;
+  color: #64748b;
+  font-family: monospace;
+  margin-top: 3px;
+  padding-top: 3px;
+  border-top: 1px dashed #e2e8f0;
+}
+
+.hub-box {
+  border-left: 4px solid #0d9488;
+}
+
+.hub-desc {
+  font-size: 0.77rem;
+  color: #475569;
+  line-height: 1.4;
+  margin-top: 5px;
+}
+
+.chip-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 8px;
+  font-size: 0.82rem;
+}
+
+.chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.chip input {
+  accent-color: #e11d48;
+}
+
+.hud-select {
+  width: 100%;
+  padding: 7px 9px;
+  border-radius: 7px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Symbol Key */
+.key-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.8rem;
+}
+
+.key-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.key-badge {
+  width: 22px;
+  height: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.hex-flood {
+  background: #2563eb;
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+}
+
+.shield-slide {
+  background: #d97706;
+  border-radius: 4px 4px 12px 12px;
+}
+
+.sq-evac {
+  background: #0d9488;
+  border-radius: 6px;
+}
+
+.sq-pref {
+  background: #0f766e;
+  border-radius: 6px;
+  border: 2px solid #facc15;
+  color: #facc15;
+}
+
+.cir-cmd {
+  background: #e11d48;
+  border-radius: 50%;
+}
+
+.cir-old {
+  background: #7c3aed;
+  border-radius: 50%;
+}
+
+.risk-bar {
+  margin-top: 4px;
+  padding-top: 6px;
+  border-top: 1px solid #e2e8f0;
+  justify-content: space-between;
+}
+
+.r-tag {
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+.r-high { background: #dc2626; }
+.r-mod { background: #d97706; }
+.r-low { background: #2563eb; }
+.r-safe { background: #0d9488; }
+
+/* Directory List */
+.dir-list {
+  list-style: none;
+  max-height: 175px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.dir-list li {
+  padding: 7px 9px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #64748b;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.dir-list li:hover {
+  background: #f1f5f9;
+}
+
+/* Custom Map Markers */
+.jv-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 13px;
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.45);
+}
+
+.jv-hex {
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+}
+
+.jv-shield {
+  border-radius: 4px 4px 14px 14px;
+  border: 2px solid #ffffff;
+}
+
+.jv-square {
+  border-radius: 7px;
+  border: 2px solid #ffffff;
+}
+
+.jv-pref {
+  border: 2.5px solid #facc15;
+  box-shadow: 0 0 12px rgba(250, 204, 21, 0.9);
+}
+
+.jv-cmd {
+  border-radius: 50%;
+  border: 2.5px solid #ffffff;
+}
+
+/* Popup */
+.jv-popup {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  min-width: 235px;
+  color: #0f172a;
+}
+
+.jv-popup h3 {
+  font-size: 0.92rem;
+  margin: 4px 0 6px 0;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 4px;
+}
+
+.jv-popup p {
+  font-size: 0.79rem;
+  margin: 4px 0;
+  line-height: 1.38;
+  color: #334155;
+}
+
+.jv-pill {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 0.69rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Footer */
+.hud-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background: rgba(15, 23, 42, 0.92);
+  color: #cbd5e1;
+  font-size: 0.73rem;
+  padding: 6px 18px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Move Leaflet layer control to bottom-left so it never overlaps the floating drawer */
+.leaflet-top.leaflet-right {
+  top: auto;
+  bottom: 36px;
+  right: auto;
+  left: 14px;
+}
+
+@media (max-width: 850px) {
+  .hud-header { left: 12px; right: 12px; }
+  .hud-drawer { top: auto; left: 12px; right: 12px; bottom: 32px; width: auto; max-height: 40vh; }
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Javier, Leyte Map Hazards and Evacution Centers</title>
+
+  <!-- Leaflet 1.9.4 CSS CDN -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating Top Header Bar -->
+  <header class="hud-header">
+    <div class="hud-brand">
+      <span class="hud-dot"></span>
+      <div>
+        <h1>Javier, Leyte Map Hazards and Evacution Centers</h1>
+        <p>Flood, Landslide &amp; Evacuation WebGIS &bull; Region VIII (PSGC: 083724000)</p>
+      </div>
+    </div>
+    <div class="hud-actions">
+      <span class="crs-tag">WGS 84 (EPSG:4326)</span>
+      <button id="btn-reset-view" class="hud-btn">Center Javier</button>
+    </div>
+  </header>
+
+  <!-- Full-Viewport Map Canvas -->
+  <main>
+    <div id="map"></div>
+  </main>
+
+  <!-- Floating Right Glassmorphic Drawer -->
+  <aside class="hud-drawer">
+    <div class="drawer-section command-strip">
+      <div class="strip-label">MUNICIPAL COMMAND COMPOUND</div>
+      <div class="strip-title">Javier Municipal Hall &amp; MDRRMO (New Bldg.)</div>
+      <div class="strip-coords">10.79443&deg; N, 124.93571&deg; E (10&deg; 47&prime; 40&Prime; N, 124&deg; 56&prime; 09&Prime; E)</div>
+      <div class="strip-sub">Adjacent Old Municipal Bldg: 10.79422&deg; N, 124.93597&deg; E (10&deg; 47&prime; 39&Prime; N, 124&deg; 56&prime; 10&Prime; E)</div>
+    </div>
+
+    <div class="drawer-section">
+      <h3>Layer &amp; Risk Controls</h3>
+      <div class="chip-filters">
+        <label class="chip"><input type="checkbox" class="layer-filter" value="Flood" checked /> Flood Zones (6)</label>
+        <label class="chip"><input type="checkbox" class="layer-filter" value="Landslide" checked /> Landslide Areas (6)</label>
+        <label class="chip"><input type="checkbox" class="layer-filter" value="Evacuation Center" checked /> Shelters (5)</label>
+      </div>
+      <select id="risk-filter" class="hud-select">
+        <option value="ALL">Show All Risk Levels</option>
+        <option value="High">High Susceptibility Only</option>
+        <option value="Moderate">Moderate Susceptibility Only</option>
+        <option value="Low">Low Susceptibility Only</option>
+        <option value="Safe">Safe (Evacuation Centers)</option>
+      </select>
+    </div>
+
+    <div class="drawer-section">
+      <h3>Geometric Symbol Key</h3>
+      <ul class="key-list">
+        <li><span class="key-badge hex-flood">&#x2B22;</span> Flood-Prone Area (Hexagon)</li>
+        <li><span class="key-badge shield-slide">&#x26A0;</span> Landslide-Prone Area (Shield)</li>
+        <li><span class="key-badge sq-evac">&#x2302;</span> School / Barangay Shelter (Square)</li>
+        <li><span class="key-badge sq-pref">&#x2605;</span> Javier Municipal Evacuation Center</li>
+        <li><span class="key-badge cir-cmd">&#x2691;</span> New Municipal Hall / MDRRMO</li>
+        <li><span class="key-badge cir-old">&#x2690;</span> Old Municipal Building (Compound)</li>
+        <li class="risk-bar">
+          <span class="r-tag r-high">High</span>
+          <span class="r-tag r-mod">Moderate</span>
+          <span class="r-tag r-low">Low</span>
+          <span class="r-tag r-safe">Safe</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="drawer-section hub-box">
+      <h3>Primary Evacuation Facility</h3>
+      <p class="hub-name">Javier Municipal Evacuation Center</p>
+      <p class="strip-coords">10.78100&deg; N, 124.95050&deg; E &bull; Brgy. Santa Cruz</p>
+      <p class="hub-desc">DPWH-built standard multi-purpose evacuation complex (~400&ndash;500 persons / 100 families capacity) serving central and eastern Javier.</p>
+    </div>
+
+    <div class="drawer-section list-box">
+      <h3>Verified Features (<span id="feature-count">0</span>)</h3>
+      <ul id="feature-list" class="dir-list"></ul>
+    </div>
+  </aside>
+
+  <footer class="hud-footer">
+    <span>Geodetic Engineering WebGIS &bull; Municipality of Javier, Leyte (Region VIII)</span>
+    <span>Verified Coordinates: OpenStreetMap, PhilAtlas, MGB Region VIII &amp; Javier MDRRMO</span>
+  </footer>
+
+  <!-- Leaflet 1.9.4 JS CDN -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+  <!-- Custom Application Script -->
+  <script src="script.js"></script>
+</body>
+</html>
